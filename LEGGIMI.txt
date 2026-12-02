@@ -1,0 +1,4 @@
+Apri index.html con il browser. Il sito usa solo HTML e CSS e funziona offline (i riferimenti esterni richiedono Internet).
+La schermata iniziale mostra un finto errore 404 e sette immagini in successione, poi apre home.html dopo 7 secondi.
+Per personalizzare i numeri sostituisci i file PNG nella cartella image, mantenendo i nomi da 1.png a 7.png.
+Il tempo di apertura della homepage e impostato nel meta refresh di index.html; i ritardi delle immagini sono in style.css.
