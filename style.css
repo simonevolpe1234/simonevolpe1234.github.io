@@ -1,43 +1,149 @@
-/* Stile comune a tutte le pagine */
+/* STILE COMUNE A TUTTE LE PAGINE */
+
+/* Seleziona il corpo della pagina HTML. */
 body {
-    background-color: #101010;
-    color: #eeeeee;
-    font-family: "Courier New", monospace;
-    margin: 0;
-    line-height: 1.6;
+    background-color: #002060; /* Sfondo blu scuro. */
+    color: #ffffff; /* Testo bianco. */
+    font-family: "Courier New", monospace; /* Carattere Courier New; in alternativa un carattere a larghezza fissa. */
+    margin: 0; /* Elimina i margini esterni predefiniti. */
+    line-height: 1.6; /* Altezza della riga pari a 1,6 volte la dimensione del carattere. */
 }
+
+/* La virgola raggruppa i selettori; il punto identifica una classe HTML. */
 .testata, .menu, .fondo {
-    text-align: center;
-    padding: 20px;
-    background-color: #202020;
+    text-align: center; /* Centra orizzontalmente il testo. */
+    padding: 20px; /* Spazio interno di 20 pixel su tutti i lati. */
+    background-color: #003080; /* Sfondo blu intermedio. */
 }
-.testata { border-bottom: 3px solid #ffb000; }
-h1 { font-size: 48px; margin: 0; }
-h1, h2, h3, a, .numero { color: #ffb000; }
-.menu { border-bottom: 1px solid #666666; }
-.contenuto { max-width: 850px; margin: auto; padding: 25px; }
-.scheda { background-color: #202020; padding: 18px; margin: 15px 0; border-left: 4px solid #ffb000; }
-.scheda h3 { margin-top: 0; }
-a:hover { color: white; }
-.fondo { border-top: 1px solid #666666; font-size: 14px; }
 
-/* Schermata introduttiva */
-.scherzo { text-align: center; padding: 60px 20px; }
-.scherzo h1 { font-size: 65px; color: #ff5555; }
-.scherzo h2 { color: #ffb000; }
-.scherzo hr { width: 60%; margin: 30px auto; }
+/* Proprietà aggiuntiva della testata. */
+.testata {
+    border-bottom: 3px solid #ffffff; /* Bordo inferiore continuo, spesso 3 pixel, bianco. */
+}
 
-/* Countdown: le sette immagini sono caricate insieme. */
-.countdown { position: relative; width: 160px; height: 160px; margin: auto; }
-.countdown img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; visibility: hidden; animation: mostra 1s step-end; }
+/* Seleziona tutti i titoli HTML h1. */
+h1 {
+    font-size: 48px; /* Dimensione del carattere. */
+    margin: 0; /* Elimina i margini esterni del titolo. */
+}
+
+/* Raggruppa titoli, collegamenti (a) ed elementi della classe numero. */
+h1, h2, h3, a, .numero {
+    color: #ffffff; /* Colore del testo bianco. */
+}
+
+/* Menu di navigazione. */
+.menu {
+    border-bottom: 1px solid #6080b0; /* Bordo inferiore continuo, azzurro, spesso 1 pixel. */
+}
+
+/* Contenitore principale della pagina. */
+.contenuto {
+    max-width: 850px; /* Larghezza massima del contenuto. */
+    margin: auto; /* Centra orizzontalmente il contenitore. */
+    padding: 25px; /* Spazio interno di 25 pixel su tutti i lati. */
+}
+
+/* Aspetto grafico delle schede. */
+.scheda {
+    background-color: #003080; /* Sfondo blu intermedio. */
+    padding: 18px; /* Spazio interno su tutti i lati. */
+    margin: 15px 0; /* Margine esterno: 15 pixel sopra e sotto, zero a destra e sinistra. */
+    border-left: 4px solid #ffffff; /* Bordo sinistro continuo, spesso 4 pixel, bianco. */
+}
+
+/* Lo spazio tra i selettori indica una relazione di discendenza:
+   seleziona solo gli h3 contenuti in elementi della classe scheda. */
+.scheda h3 {
+    margin-top: 0; /* Elimina il margine superiore del titolo. */
+}
+
+/* :hover e' una pseudo-classe: si attiva al passaggio del puntatore. */
+a:hover {
+    color: #80cfff; /* Rende azzurro chiaro il testo del collegamento. */
+}
+
+/* Fondo della pagina. */
+.fondo {
+    border-top: 1px solid #6080b0; /* Bordo superiore continuo, azzurro, spesso 1 pixel. */
+    font-size: 14px; /* Dimensione del carattere. */
+}
+
+/* SCHERMATA INTRODUTTIVA */
+.scherzo {
+    text-align: center; /* Centra il testo. */
+    padding: 60px 20px; /* Spazio interno: 60 pixel sopra e sotto, 20 ai lati. */
+}
+
+/* Titoli h1 della schermata introduttiva.
+   Questo selettore e' piu' specifico del semplice h1. */
+.scherzo h1 {
+    font-size: 65px; /* Dimensione del titolo. */
+    color: #ffffff; /* Colore bianco. */
+}
+
+/* Titoli h2 della schermata introduttiva. */
+.scherzo h2 {
+    color: #ffffff; /* Colore bianco. */
+}
+
+/* Linea orizzontale (tag HTML hr) della schermata introduttiva. */
+.scherzo hr {
+    width: 60%; /* Larghezza pari al 60% del contenitore. */
+    margin: 30px auto; /* 30 pixel sopra e sotto; centratura orizzontale. */
+}
+
+/* COUNTDOWN: le sette immagini sono caricate insieme. */
+.countdown {
+    position: relative; /* Riferimento per il posizionamento assoluto delle immagini. */
+    width: 160px; /* Larghezza del contenitore. */
+    height: 160px; /* Altezza del contenitore. */
+    margin: auto; /* Centra orizzontalmente il contenitore. */
+}
+
+/* Seleziona tutte le immagini contenute nella classe countdown. */
+.countdown img {
+    position: absolute; /* Posiziona le immagini rispetto al contenitore countdown. */
+    top: 0; /* Nessuna distanza dal bordo superiore. */
+    left: 0; /* Nessuna distanza dal bordo sinistro: le immagini si sovrappongono. */
+    width: 100%; /* Occupa tutta la larghezza del contenitore. */
+    height: 100%; /* Occupa tutta l'altezza del contenitore. */
+    visibility: hidden; /* Immagine inizialmente invisibile. */
+    animation: mostra 1s step-end; /* Animazione mostra, durata 1 secondo, cambio di stato alla fine. */
+}
+
+/* @keyframes definisce gli stati dell'animazione chiamata mostra. */
 @keyframes mostra {
-    from { visibility: visible; }
-    to { visibility: hidden; }
+    from { /* Stato iniziale (0%). */
+        visibility: visible; /* Rende visibile l'immagine. */
+    }
+    to { /* Stato finale (100%). */
+        visibility: hidden; /* Rende invisibile l'immagine. */
+    }
 }
-.countdown .numero7 { animation-delay: 0s; }
-.countdown .numero6 { animation-delay: 1s; }
-.countdown .numero5 { animation-delay: 2s; }
-.countdown .numero4 { animation-delay: 3s; }
-.countdown .numero3 { animation-delay: 4s; }
-.countdown .numero2 { animation-delay: 5s; }
-.countdown .numero1 { animation-delay: 6s; }
+
+/* animation-delay indica quanto attendere prima di avviare l'animazione. */
+.countdown .numero7 {
+    animation-delay: 0s; /* Mostra il 7 da 0 a 1 secondo. */
+}
+.countdown .numero6 {
+    animation-delay: 1s; /* Mostra il 6 da 1 a 2 secondi. */
+}
+.countdown .numero5 {
+    animation-delay: 2s; /* Mostra il 5 da 2 a 3 secondi. */
+}
+.countdown .numero4 {
+    animation-delay: 3s; /* Mostra il 4 da 3 a 4 secondi. */
+}
+.countdown .numero3 {
+    animation-delay: 4s; /* Mostra il 3 da 4 a 5 secondi. */
+}
+.countdown .numero2 {
+    animation-delay: 5s; /* Mostra il 2 da 5 a 6 secondi. */
+}
+.countdown .numero1 {
+    animation-delay: 6s; /* Mostra l'1 da 6 a 7 secondi. */
+}
+
+/* Dopo 7 secondi tutte le immagini tornano invisibili.
+   Il CSS non esegue automaticamente il passaggio a un'altra pagina. */
