@@ -1,101 +1,103 @@
 CHANGELOG – ERROR 200
 Autore: Simone Volpe – 4SI – ITI Marconi Verona
 Anno scolastico 2026/2027
-Versione finale: 1.0.0
-
 Ricostruzione delle attività: gli orari intermedi e le revisioni sono indicativi, non derivano da uno storico registrato.
 
-MERCOLEDÌ 02/12/2026 – 05:00–07:28 (2 h 28 min)
+MERCOLEDI' 02/12/2026
 
-05:00 – Rev. 0.1.0 – Progettazione iniziale
+Progettazione iniziale
 - Scelta del tema, del nome ERROR 200 e delle cinque tecnologie da trattare.
 - Definizione della struttura generale del sito.
 
-05:18 – Rev. 0.1.1 – Organizzazione del progetto
+Organizzazione del progetto
 - Creazione della cartella ERROR200 e della sottocartella image.
 - Creazione dei primi file HTML e del foglio style.css.
 - Definizione dei collegamenti tra i documenti.
 
-05:35 – Rev. 0.2.0 – Struttura HTML
+Struttura HTML
 - Inserimento di DOCTYPE, lingua italiana, UTF-8 e viewport.
 - Collegamento al CSS e suddivisione in head e body.
 
-05:55 – Rev. 0.2.1 – Struttura grafica comune
+Struttura grafica comune
 - Creazione della testata, del titolo, del sottotitolo e del menu.
 - Definizione dell’area contenuti e del fondo pagina.
 
-06:15 – Rev. 0.3.0 – Foglio di stile CSS
+Foglio di stile CSS
 - Impostazione dello sfondo scuro, dei colori e del carattere Courier New.
 - Definizione di margini, bordi e spaziature.
 - Creazione delle classi testata, menu, contenuto e fondo.
 
-06:40 – Rev. 0.3.1 – Homepage
+Homepage
 - Sviluppo di home.html e inserimento del testo introduttivo.
 - Creazione delle cinque schede e della classe CSS scheda.
 - Inserimento dei collegamenti agli approfondimenti.
 
-07:00 – Rev. 0.4.0 – Primi approfondimenti
+Primi approfondimenti
 - Creazione di microonde.html e pacemaker.html.
 - Struttura comune: obiettivo, imprevisto, intuizione ed eredità.
 - Collegamenti per la navigazione sequenziale.
 
-07:20 – Rev. 0.4.1 – Controllo intermedio
+Controllo intermedio
 - Revisione HTML, uniformità grafica e collegamenti.
 - Salvataggio dello stato intermedio.
 
-07:28 – Fine della prima sessione.
+Fine della prima sessione.
 
-GIOVEDÌ 03/12/2026 – 05:32–07:43 (2 h 11 min)
+GIOVEDI' 03/12/2026
 
-05:32 – Rev. 0.5.0 – Ripresa dello sviluppo
+Ripresa dello sviluppo
 - Riapertura del progetto e revisione del lavoro precedente.
 
-05:45 – Rev. 0.5.1 – Completamento degli approfondimenti
+Completamento degli approfondimenti
 - Creazione di postit.html, teflon.html e web.html.
 - Inserimento dei contenuti, numerazione dei fascicoli e collegamenti.
-
-06:05 – Rev. 0.6.0 – Pagina conclusiva
+Pagina conclusiva
 - Creazione di conclusioni.html e inserimento delle considerazioni finali.
 - Spiegazione del nome ERROR 200 e del codice HTTP 200 OK.
 - Collegamenti esterni e ritorno alla homepage.
-
-06:20 – Rev. 0.7.0 – Schermata introduttiva
+Schermata introduttiva
 - Sviluppo di index.html con simulazione di errore 404.
 - Inserimento del messaggio «Compito di informatica non trovato!».
 - Definizione della classe scherzo e del collegamento per saltare lo scherzo.
 
-06:40 – Rev. 0.8.0 – Countdown
+Countdown
 - Inserimento delle sette immagini PNG nella cartella image.
 - Creazione del contenitore countdown e sovrapposizione delle immagini.
 - Impostazione della visibilità e dell’animazione mediante @keyframes.
 - Durata di un secondo per immagine e animation-delay per la sequenza da 7 a 1.
 
-07:00 – Rev. 0.8.1 – Apertura automatica della homepage
+Apertura automatica della homepage
 - Inserimento di meta refresh con attesa di sette secondi.
 - Reindirizzamento a home.html senza JavaScript.
 
-07:15 – Rev. 0.9.0 – Rifinitura grafica e funzionale
+Rifinitura grafica
 - Uniformazione dei colori, titoli, margini e spaziature.
 - Personalizzazione dei collegamenti con :hover.
 - Revisione del menu e predisposizione per schermi di dimensioni differenti.
 
-07:30 – Rev. 0.9.1 – Documentazione e controlli finali
+Documentazione e controlli finali
 - Revisione della navigazione, del countdown e del reindirizzamento.
 - Controllo dei percorsi relativi delle immagini.
 - Creazione di LEGGIMI.txt con istruzioni di avvio e personalizzazione.
 
-07:43 – Rev. 1.0.0 – Completamento del progetto
+VENERDI' 04/12/2026
+- Cambio colore sfondo e caratteri
+- inserimento immagini logo laterali
+
+Completamento del progetto
 - Consolidamento dei contenuti, organizzazione dei file e preparazione della versione finale.
 - Fine della seconda sessione.
 
-RIEPILOGO
-02/12/2026: 2 ore e 28 minuti
-03/12/2026: 2 ore e 11 minuti
-Totale: 4 ore e 39 minuti
 
-Caratteristiche della versione 1.0.0:
-- 8 pagine HTML, foglio CSS condiviso, 7 immagini PNG.
-- 5 fascicoli di approfondimento e menu comune.
+- 8 pagine HTML, foglio CSS condiviso, 9 immagini PNG.
+- 5 argomenti
 - Simulazione di errore 404, countdown CSS e reindirizzamento HTML.
-- Nessun JavaScript o libreria esterna necessaria.
-- Funzionamento offline, ad eccezione dei riferimenti esterni.
+
+- Funzionamento offline + riferimenti esterni.
+
+
+da implementare link sui loghi 
+pagina contatto e breve biografia dello studente
+
+
+
