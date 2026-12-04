@@ -1,5 +1,120 @@
 /* STILE COMUNE A TUTTE LE PAGINE */
+/* IMPOSTAZIONE DELLA TESTATA */
 
+.testata {
+
+    /* Rende la testata il riferimento
+       per il posizionamento dei due loghi */
+    position: relative;
+
+    /* Riserva spazio laterale per i loghi */
+    padding-left: 150px;
+    padding-right: 150px;
+
+    /* Imposta l'altezza minima della testata */
+    min-height: 100px;
+}
+
+
+/* LOGO SINISTRO */
+
+.testata::before {
+
+    /* Crea uno pseudo-elemento vuoto */
+    content: "";
+
+    /* Permette il posizionamento nella testata */
+    position: absolute;
+
+    /* Distanza dal bordo sinistro */
+    left: 20px;
+
+    /* Posizionamento verticale al centro */
+    top: 50%;
+    transform: translateY(-50%);
+
+    /* Dimensioni del logo */
+    width: 220px;
+    height: 200px;
+
+    /* Percorso dell'immagine */
+    background-image: url("image/logo1.png");
+
+    /* Evita la ripetizione dell'immagine */
+    background-repeat: no-repeat;
+
+    /* Mantiene le proporzioni originali */
+    background-size: contain;
+
+    /* Centra l'immagine nel suo spazio */
+    background-position: center;
+}
+
+
+/* LOGO DESTRO */
+
+.testata::after {
+
+    /* Crea uno pseudo-elemento vuoto */
+    content: "";
+
+    /* Permette il posizionamento nella testata */
+    position: absolute;
+
+    /* Distanza dal bordo destro */
+    right: 20px;
+
+    /* Posizionamento verticale al centro */
+    top: 50%;
+    transform: translateY(-50%);
+
+    /* Dimensioni del logo */
+    width: 220px;
+    height: 200px;
+
+    /* Percorso dell'immagine */
+    background-image: url("image/logo2.png");
+
+    /* Evita la ripetizione dell'immagine */
+    background-repeat: no-repeat;
+
+    /* Mantiene le proporzioni originali */
+    background-size: contain;
+
+    /* Centra l'immagine nel suo spazio */
+    background-position: center;
+}
+
+
+/* ADATTAMENTO AGLI SCHERMI PICCOLI */
+
+@media (max-width: 700px) {
+
+    .testata {
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+
+    /* Riduce le dimensioni dei loghi */
+    .testata::before,
+    .testata::after {
+        width: 60px;
+        height: 60px;
+    }
+
+    .testata::before {
+        left: 10px;
+    }
+
+    .testata::after {
+        right: 10px;
+    }
+
+    /* Riduce la dimensione del titolo */
+    .testata h1 {
+        font-size: 28px;
+    }
+}
 /* Seleziona il corpo della pagina HTML. */
 body {
     background-color: #002060; /* Sfondo blu scuro. */
